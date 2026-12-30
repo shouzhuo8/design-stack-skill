@@ -4,7 +4,21 @@
 
 > **Integration only.** This repository contains no upstream design assets — only original orchestration logic and links. All design content, components, icons, and animations belong to the upstream projects listed in [ATTRIBUTION.md](ATTRIBUTION.md). Not affiliated with or endorsed by any upstream project.
 
-[中文说明](README.zh-CN.md)
+[中文说明](README.zh-CN.md) · [Live landing page](https://shouzhuo8.github.io/design-stack-skill/)
+
+## Preview
+
+![Design Stack landing page](assets/hero.png)
+
+### Motion demos
+
+**Hero — five-layer stack assembly, particle constellation, gradient shine:**
+
+![Hero animation](assets/demo-hero.gif)
+
+**Live token engine — one UI re-skinned across five real brand token sets; colors, radii and motion personality switch together:**
+
+![Theme engine animation](assets/demo-themes.gif)
 
 ## Why
 
@@ -57,6 +71,8 @@ references/design-md-template.md# DESIGN.md template with motion tokens
 references/sources.md           # upstream catalog (licenses, roles)
 ATTRIBUTION.md                  # full credits + license notes
 LICENSE                         # MIT — covers our original content only
+docs/index.html                 # landing page (served via GitHub Pages)
+assets/                         # README previews: static PNG + animated GIFs
 ```
 
 ## License

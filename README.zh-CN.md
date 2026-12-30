@@ -4,7 +4,21 @@
 
 > **仅作整合。** 本仓库不包含任何上游设计资产，只有原创的编排逻辑与链接。所有设计内容、组件、图标、动画均归属 [ATTRIBUTION.md](ATTRIBUTION.md) 中列出的上游项目。与任何上游项目无附属或背书关系。
 
-[English](README.md)
+[English](README.md) · [在线落地页](https://shouzhuo8.github.io/design-stack-skill/)
+
+## 预览
+
+![Design Stack 落地页](assets/hero.png)
+
+### 动态演示
+
+**首屏——五层栈装配、粒子星群、渐变流光：**
+
+![首屏动画](assets/demo-hero.gif)
+
+**实时令牌引擎——同一套 UI 在五个真实品牌令牌间换肤；颜色、圆角与动效性格一起切换：**
+
+![换肤引擎动画](assets/demo-themes.gif)
 
 ## 为什么做这个
 
@@ -57,6 +71,8 @@ references/design-md-template.md# 含 motion 令牌的 DESIGN.md 模板
 references/sources.md           # 上游目录（许可证、分工）
 ATTRIBUTION.md                  # 完整出处 + 许可说明
 LICENSE                         # MIT —— 仅覆盖本仓库原创内容
+docs/index.html                 # 落地页（GitHub Pages 在线访问）
+assets/                         # README 预览：静态 PNG + 动态 GIF
 ```
 
 ## 许可证
